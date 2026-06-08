@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot-first AI UI Workflow"
+  short_description: "AI UI to Godot runtime pipeline"
+  default_prompt: "Use $godot-first-ai-ui-workflow to turn this UI idea or reference image into Godot-ready assets, layout contract, scene integration, and verification."
