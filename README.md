@@ -150,4 +150,4 @@ A normal image-generation workflow often stops at a nice-looking picture. This s
 
 ## License
 
-Add your preferred license before publishing if you want others to reuse or modify this skill.
+No license has been selected yet. Add a license if you want others to reuse, modify, or redistribute this skill under explicit terms.
